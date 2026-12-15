@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ÁGHORA Negócios Imobiliários. Negociações imobiliárias, loteamentos, desdobros e regularização de imóveis urbanos e rurais.">
+<title>ÁGHORA | Negócios Imobiliários</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: #263445;
+  line-height: 1.6;
+}
+
+header {
+  background: #102943;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #d6ad62;
+  letter-spacing: 2px;
+}
+
+.logo small {
+  display: block;
+  font-size: 11px;
+  color: white;
+  letter-spacing: 2px;
+  font-weight: normal;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #d6ad62; }
+
+.hero {
+  min-height: 520px;
+  background:
+  linear-gradient(90deg, rgba(9,29,48,.94), rgba(9,29,48,.45)),
+  url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 70px 9%;
+  color: white;
+}
+
+.hero-content { max-width: 680px; }
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero h1 span { color: #dfb96e; }
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c99b4e;
+  color: #102943;
+  padding: 14px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover { background: #e4c17d; }
+
+section { padding: 70px 8%; }
+
+.section-title {
+  text-align: center;
+  color: #102943;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #697887;
+  margin-bottom: 40px;
+}
+
+.about {
+  background: #f5f6f8;
+  text-align: center;
+}
+
+.about p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.service {
+  padding: 28px;
+  background: white;
+  border: 1px solid #e2e6ea;
+  border-radius: 9px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.05);
+}
+
+.service h3 {
+  color: #b48742;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.service ul { padding-left: 19px; }
+
+.service li { margin-bottom: 8px; }
+
+.highlight {
+  background: #102943;
+  color: white;
+  text-align: center;
+}
+
+.highlight h2 {
+  color: #dfb96e;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  background: #f5f6f8;
+  text-align: center;
+}
+
+.contact-box {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.contact-box p { margin: 12px 0; }
+
+.contact-box a {
+  color: #102943;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #0b1e31;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer span { color: #dfb96e; }
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #20b85a;
+  color: white;
+  text-decoration: none;
+  padding: 14px 19px;
+  border-radius: 35px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #0004;
+  z-index: 10;
+}
+
+@media(max-width: 650px) {
+  header { justify-content: center; text-align: center; }
+  nav { justify-content: center; }
+  .hero { min-height: 440px; }
+  section { padding: 50px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    ÁGHORA
+    <small>NEGÓCIOS IMOBILIÁRIOS</small>
+  </div>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#empresa">Quem somos</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Seu patrimônio merece <span>boas oportunidades.</span></h1>
+    <p>
+      Negociações imobiliárias, loteamentos e soluções
+      para regularização de imóveis urbanos e rurais.
+    </p>
+    <a class="btn"
+       href="https://wa.me/5514996162775"
+       target="_blank">
+       Fale conosco
+    </a>
+  </div>
+</section>
+
+<section class="about" id="empresa">
+  <h2 class="section-title">Quem somos</h2>
+  <p>
+    A ÁGHORA Negócios Imobiliários atua na área de
+    negociações imobiliárias, desenvolvimento de loteamentos,
+    comercialização de imóveis e apoio técnico em projetos
+    de regularização urbana e rural.
+    Nosso objetivo é oferecer soluções com responsabilidade,
+    transparência e profissionalismo.
+  </p>
+</section>
+
+<section id="servicos">
+  <h2 class="section-title">Nossos serviços</h2>
+  <p class="section-subtitle">
+    Soluções imobiliárias urbanas e rurais.
+  </p>
+
+  <div class="services-grid">
+
+    <div class="service">
+      <h3>Negociações imobiliárias</h3>
+      <ul>
+        <li>Compra e venda de imóveis.</li>
+        <li>Venda de casas e terrenos.</li>
+        <li>Negociações imobiliárias.</li>
+        <li>Compra e venda de sítios e fazendas.</li>
+        <li>Intermediação imobiliária.</li>
+      </ul>
+    </div>
+
+    <div class="service">
+      <h3>Loteamentos e terrenos</h3>
+      <ul>
+        <li>Projetos de loteamentos.</li>
+        <li>Desenvolvimento de loteamentos.</li>
+        <li>Venda de lotes.</li>
+        <li>Comercialização de loteamentos.</li>
+        <li>Desdobro de terrenos.</li>
+        <li>Desmembramento e unificação de áreas.</li>
+      </ul>
+    </div>
+
+    <div class="service">
+      <h3>Regularização urbana</h3>
+      <ul>
+        <li>Usucapião urbano.</li>
+        <li>Regularização de imóveis urbanos.</li>
+        <li>Registro e matrícula de imóveis.</li>
+        <li>Retificação de áreas e matrículas.</li>
+        <li>Levantamentos e documentação técnica.</li>
+      </ul>
+    </div>
+
+    <div class="service">
+      <h3>Regularização rural</h3>
+      <ul>
+        <li>Usucapião rural.</li>
+        <li>Regularização de propriedades rurais.</li>
+        <li>Georreferenciamento.</li>
+        <li>Orientação sobre CAR e CCIR.</li>
+        <li>Orientação sobre ITR.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>Do terreno à realização do seu patrimônio.</h2>
+  <p>
+    Conte com a ÁGHORA para encontrar soluções
+    e oportunidades imobiliárias.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Projetos e soluções técnicas</h2>
+  <p class="section-subtitle">
+    Atendimento técnico para imóveis urbanos e rurais.
+  </p>
+  <div class="services-grid">
+    <div class="service">
+      <h3>Projetos técnicos</h3>
+      <p>
+        Levantamentos, plantas, memoriais descritivos
+        e documentação técnica.
+      </p>
+    </div>
+    <div class="service">
+      <h3>Projetos de Regularização de Imóveis</h3>
+      <p>
+        Projetos e soluções técnicas para regularização
+        de propriedades urbanas e rurais.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <h2 class="section-title">Fale conosco</h2>
+  <p class="section-subtitle">
+    Entre em contato e conheça nossas soluções.
+  </p>
+
+  <div class="contact-box">
+    <p><strong>ÁGHORA – NEGÓCIOS IMOBILIÁRIOS</strong></p>
+
+    <p>Telefone / WhatsApp:</p>
+    <p>
+      <a href="https://wa.me/5514996162775" target="_blank">
+        (14) 99616-2775
+      </a>
+    </p>
+
+    <p>E-mail:</p>
+    <p>
+      <a href="mailto:arquiteturaalves@hotmail.com">
+        arquiteturaalves@hotmail.com
+      </a>
+    </p>
+
+    <br>
+    <a class="btn"
+       href="https://wa.me/5514996162775"
+       target="_blank">
+       Conversar pelo WhatsApp
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><span>ÁGHORA</span> – NEGÓCIOS IMOBILIÁRIOS</p>
+  <p>Do terreno à realização do seu patrimônio.</p>
+  <p>© 2026 – Todos os direitos reservados.</p>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/5514996162775"
+   target="_blank">
+   WhatsApp
+</a>
+
+</body>
+</html>
